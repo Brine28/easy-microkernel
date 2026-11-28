@@ -1,0 +1,16 @@
+# Build outputs
+/build/
+/iso_root/
+/init.elf
+/init.bin
+/kernel.elf
+/ukernel.iso
+
+# External dependencies (downloaded by Makefile)
+/limine-protocol/
+/limine-binary/
+/limine-binary.tar.gz
+
+# Compiled objects
+*.o
+*.d
