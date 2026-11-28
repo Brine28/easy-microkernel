@@ -126,7 +126,3 @@ This project is intentionally small and still under active development. The curr
 - Thread-exit memory reclamation is not implemented yet.
 - There is no filesystem, storage stack, network stack, general-purpose program loader, or SMP support.
 - The user-space ABI and memory-management implementation are minimal and should not be treated as a security boundary.
-
-## License
-
-No project-level license has been added yet. Until a license is added, the repository should not be assumed to grant standard open-source reuse, modification, or redistribution permissions. The Limine dependencies retain their own licenses.
